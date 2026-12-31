@@ -113,5 +113,7 @@ Future updates may be made at the creator’s discretion.
 ## 更新履歴 / Changelog / 변경 이력
 
 ### 2026-10-05
-
 - 公開版をリリース / Initial public release / 공개 버전 출시
+
+### 2026-12-31
+- iPhone版（Safari/Chrome）のサブジョブ選択不具合を修正 / Fixed an issue with sub job selection on iPhone (Safari/Chrome). / iPhone(Safari/Chrome)에서 서브 직업 선택이 올바르게 작동하지 않던 문제를 수정했습니
